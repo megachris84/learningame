@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "learningame",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "03d48196-873c-414c-a5f4-15e29776c6fd",
+      "database_name": "learning_game_db"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
